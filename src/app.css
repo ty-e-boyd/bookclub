@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-team-1: #3b82f6;
+	--color-team-2: #10b981;
+	--font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+	font-family: var(--font-family-sans);
+}

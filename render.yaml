@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: book-challenge
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: node build
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: PUBLIC_SUPABASE_URL
+        sync: false
+      - key: PUBLIC_SUPABASE_ANON_KEY
+        sync: false
